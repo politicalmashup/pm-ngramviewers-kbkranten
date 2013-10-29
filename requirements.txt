@@ -1,0 +1,9 @@
+Flask==0.10.1
+Flask-Assets==0.8
+Flask-Script==0.6.2
+elasticsearch==0.4.1
+fabric==1.8.0
+uWSGI==1.9.17.1
+cssmin==0.1.4
+closure==20121212
+pytz==2013.7
