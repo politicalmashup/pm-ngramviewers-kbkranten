@@ -1,6 +1,6 @@
 # KBKranten Ngramviewer
 
-The KBKranten Ngramviewer analyzes and indexes the <u>[Historische Kranten][kbkranten]</u> corpus of the <u>[Royal Library][kb]</u> op to 5-grams in Elasticsearch, and provides an API that allows for `suggest/<term>` and `search/<term>` on that corpus. The `search/<term>` endpoint filters the corpus on the `<term>` and returns a histogram of the frequency and the *relative* frequency (frequency of that ngram in a year / total number of ngrams with that n in that year).
+The KBKranten Ngramviewer analyzes and indexes the <u>[Historische Kranten][kbkranten]</u> corpus of the <u>[Royal Library][kb]</u> up to 5-grams in Elasticsearch, and provides an API that allows for `suggest/<term>` and `search/<term>` on that corpus. The `search/<term>` endpoint filters the corpus on the `<term>` and returns a histogram of the frequency and the *relative* frequency (frequency of that ngram in a year / total number of ngrams with that n in that year).
 
 Also, there is a <u>[webinterface][kbngramviewer]</u> on top of the API that visualizes the `<term>` histograms, and links back to the <u>[Historische kranten][kbkranten]</u> website to provide the user with some context.
 
