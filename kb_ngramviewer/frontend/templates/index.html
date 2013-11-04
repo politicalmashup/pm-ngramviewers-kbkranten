@@ -45,9 +45,7 @@
     </div>
     <div id="share" class="col-xs-12 col-md-3"></div>
     <div id="graph" class="col-xs-12 col-md-12"></div>
-  </div>
-  <div class="row">
-    <div class="about col-xs-12 col-md-12">
+    <div id="about" class="col-xs-12 col-md-12">
       <div class="col-xs-6 col-md-6">
         <p class="lead">Wat is dit?</p>
         <p>
@@ -66,10 +64,6 @@
           De distributie van kranten over tijd in deze collectie is <a href="http://politicalmashup.nl/2013/03/de-omvang-van-het-kb-kranten-archief/" target="_blank">niet uniform</a>: er zijn veel meer artikelen (en dus woorden) van kranten die rond de Tweede Wereldoorlog zijn gepubliceerd beschikbaar. Om te voorkomen dat elke grafiek, ongeacht op welke ngrammen er gezocht is, er hetzelfde uitziet, wordt op de y-as de <i>relatieve frequentie</i> van een ngram in een jaar weergegeven in plaats van de <i>absolute frequentie</i>. De y-as toont dus het <b>percentage</b> dat het betreffende ngram uitmaakt van alle ngrammen <b>in dat jaar</b>.
         </p>
       </div>
-    </div>
-  </div>
-  <div class="row">
-    <div class="about col-xs-12 col-md-12">
       <div class="col-xs-6 col-md-6">
         <p class="lead">Wat zit er in de zoekmachine?</p>
         <p>
@@ -101,19 +95,15 @@
 
           Daarnaast hebben we leestekens verwijderd, zodat we &#8220;amet&#8221; en &#8220;amet,&#8221; niet als verschillende termen zien. Ook worden alle hoofdletters vervangen door kleine letters, zodat &#8220;Lorem&#8221; en &#8220;lorem&#8221; als dezelfde woorden gezien worden. Het nadeel is dat woorden waar hoofdletters een andere betekenis aanduiden (&#8220;Bakker&#8221; bijvoorbeeld) op één hoop worden gegooid.
         </p>
-        <p id="pmlogo">
-          <a href="http://politicalmashup.nl" target="_blank"><img src="/static/img/mashup.png"></a>
-        </p>
+      </div>
+      <div class="col-xs-6 col-md-6">
+        <p class="lead">Totstandkoming</p>
+        <p>Deze applicatie is ontwikkeld door <a href="http://dispectu.com/" target="_blank">Dispectu</a> en <a href="http://politicalmashup.nl/" target="_blank">PoliticalMashup</a> en is mede tot stand gekomen met de financiële bijdrage van de <a href="http://politicalmashup.nl/2012/10/politicalmashup-wint-nederlandse-dataprijs-2012/" target="_blank">Nederlandse Dataprijs 2012</a> van <a href="http://www.dans.knaw.nl/" target="_blank">DANS-KNAW</a>.</p>
+        <p><img src="/static/img/logos.jpg" /></p>
       </div>
     </div>
   </div>
-  <div class="row">
-    <div id="footer" class="col-xs-12 col-md-12">
-      <p class="text-muted">
-        Deze applicatie is ontwikkeld door <a href="http://dispectu.com" target="_blank">Dispectu</a> en <a href="http://politicalmashup.nl" target="_blank">PoliticalMashup</a>.
-      </p>
-    </div>
-  </div>
+
 {% assets "js_all" -%}
   <script src="{{ ASSET_URL }}"></script>
 {% endassets %}
