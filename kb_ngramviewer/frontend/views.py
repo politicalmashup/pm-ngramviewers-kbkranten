@@ -175,6 +175,6 @@ def stats():
     stats = {'Total': '{0:,d}'.format(res['_all']['total']['docs']['count']).replace(',', '.')}
     for index, stat in res['indices'].iteritems():
         # Yuck. Don't look here
-        index = index[0] + '-' + index[1:-1] + 'men'
+        index = index[0] + '-' + index[1:-4] + 'men'
         stats[index] = '{0:,d}'.format(stat['total']['docs']['count']).replace(',', '.')
     return stats
