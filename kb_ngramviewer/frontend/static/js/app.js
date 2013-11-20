@@ -489,8 +489,11 @@ ILPSLogging_ready.push(function(){
                         .attr('target', '_blank')
                         .attr('xlink:href', function(d){
                             var year = d[0].getFullYear();
-                            return '/results?q=' + d[2] + '&date_start=' + year + '-01-01' +
-                                   '&date_end=' + year + '-12-31';
+                            return 'http://kranten.delpher.nl/nl/results/index/coll/ddd/query//cql/%28date+_gte_+01-01-' +
+                                    year + '%29/cql/%28date+_lte_+31-12-' + year +
+                                    '%29/cql/%28content+exact+%22' + d[2] + '%22%29';
+                            // return '/results?q=' + d[2] + '&date_start=' + year + '-01-01' +
+                            //        '&date_end=' + year + '-12-31';
                         })
                       .append('circle')
                         .attr('data-original-title', function(d){
